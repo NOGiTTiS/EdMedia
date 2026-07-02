@@ -57,15 +57,12 @@ export default function Navigation() {
       <header className="sticky top-0 z-40 w-full glassmorphism border-b border-card-border shadow-xs">
         <div className="flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-primary text-white shadow-md shadow-brand-primary-light">
-              <School className="h-5 w-5" />
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white shadow-xs overflow-hidden p-0.5 border border-gray-100 dark:border-gray-800">
+              <img src="/logo.png" alt="โรงเรียนเตรียมอุดมศึกษา ภาคเหนือ" className="h-full w-full object-contain" />
             </div>
             <div>
               <h1 className="text-base sm:text-lg font-bold tracking-tight text-foreground flex items-center gap-1.5">
                 TUNorth EdMedia
-                <span className="hidden md:inline-block text-xs font-semibold px-2 py-0.5 rounded-full bg-brand-primary-light text-brand-primary">
-                  มาตรฐาน 3.2.4
-                </span>
               </h1>
               <p className="hidden sm:block text-xxs text-gray-500 dark:text-gray-400">
                 ระบบสารสนเทศด้านสื่อ เทคโนโลยี และแหล่งเรียนรู้ โรงเรียนเตรียมอุดมศึกษาภาคเหนือ

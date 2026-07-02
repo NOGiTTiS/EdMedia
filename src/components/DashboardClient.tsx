@@ -158,10 +158,7 @@ export default function DashboardClient({ initialMediaList, initialUsageReports 
         
         <div className="relative flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div className="space-y-2 max-w-xl">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur-md">
-              <Sparkles className="h-3.5 w-3.5" />
-              มาตรฐานที่ 3.2.4
-            </div>
+            
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
               สารสนเทศด้านสื่อ เทคโนโลยี และแหล่งเรียนรู้
             </h2>
