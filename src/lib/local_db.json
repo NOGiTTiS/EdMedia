@@ -1,0 +1,110 @@
+{
+  "media": [
+    {
+      "id": "m1-math-game",
+      "timestamp": "2026-06-01T08:30:00.000Z",
+      "academicYear": "2568",
+      "semester": "1",
+      "teacherName": "นงค์ลักษณ์ พัฒนพงษ์",
+      "learningGroup": "คณิตศาสตร์",
+      "mediaTitle": "เกมบิงโกเศษส่วนหรรษา (Fraction Bingo Game)",
+      "category": "5. Game Development",
+      "description": "สื่อบิงโกฝึกทักษะการคำนวณเศษส่วน การเปรียบเทียบค่าเศษส่วน สำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 1",
+      "fileUrl": "https://drive.google.com/open?id=mock-bingo-fraction-game",
+      "tags": "เศษส่วน, เกมคณิตศาสตร์, ม.1"
+    },
+    {
+      "id": "m2-science-lab",
+      "timestamp": "2026-06-15T09:15:00.000Z",
+      "academicYear": "2568",
+      "semester": "1",
+      "teacherName": "สมศักดิ์ รักวิทยา",
+      "learningGroup": "วิทยาศาสตร์และเทคโนโลยี",
+      "mediaTitle": "ห้องทดลองเสมือนจริงเรื่องโครงสร้างเซลล์พืช (Virtual Plant Cell VR)",
+      "category": "4. Application",
+      "description": "แอปพลิเคชันห้องปฏิบัติการเสมือนจริง VR เพื่อการศึกษาโครงสร้าง หน้าที่ และออร์แกเนลล์ต่างๆ ภายในเซลล์พืช",
+      "fileUrl": "https://drive.google.com/open?id=mock-plant-cell-vr",
+      "tags": "ชีววิทยา, เซลล์พืช, VR, ม.4"
+    },
+    {
+      "id": "m3-thai-vocab",
+      "timestamp": "2026-06-20T14:00:00.000Z",
+      "academicYear": "2568",
+      "semester": "1",
+      "teacherName": "กมลวรรณ ดวงแก้ว",
+      "learningGroup": "ภาษาไทย",
+      "mediaTitle": "แบบฝึกทักษะการอ่านคำสมาส-สนธิ ผ่านการจำแนกคำพ้อง",
+      "category": "1. Educational Media",
+      "description": "แบบฝึกพัฒนาการเรียนรู้หลักภาษาไทย เรื่องการสมาสและสนธิในวรรณคดีไทย สำหรับชั้นมัธยมศึกษาปีที่ 3",
+      "fileUrl": "https://drive.google.com/open?id=mock-thai-samas-sondhi",
+      "tags": "หลักภาษาไทย, สมาสสนธิ, ม.3"
+    },
+    {
+      "id": "m4-eng-bot",
+      "timestamp": "2026-11-05T10:45:00.000Z",
+      "academicYear": "2568",
+      "semester": "2",
+      "teacherName": "จอห์น ดีน",
+      "learningGroup": "ภาษาต่างประเทศ",
+      "mediaTitle": "English Conversational Chatbot (EngBot v1.0)",
+      "category": "2. Tools Development",
+      "description": "เครื่องมือแชทบอทสนทนาภาษาอังกฤษโดยใช้ AI เพื่อกระตุ้นทักษะการโต้ตอบในชีวิตประจำวันของนักเรียน",
+      "fileUrl": "https://drive.google.com/open?id=mock-engbot-tool",
+      "tags": "English, Chatbot, AI, Speaking"
+    },
+    {
+      "id": "m5-physics-exp",
+      "timestamp": "2026-11-20T11:30:00.000Z",
+      "academicYear": "2568",
+      "semester": "2",
+      "teacherName": "สมศักดิ์ รักวิทยา",
+      "learningGroup": "วิทยาศาสตร์และเทคโนโลยี",
+      "mediaTitle": "ชุดทดลองตรวจสอบการตกอิสระและแรงโน้มถ่วง (Free Fall Gravity Experiment Board)",
+      "category": "3. Theory Experiment",
+      "description": "ชุดทดลองการตกแบบอิสระพร้อมติดตั้งเซ็นเซอร์ตรวจวัดความเร่งและบันทึกข้อมูลแบบเรียลไทม์",
+      "fileUrl": "https://drive.google.com/open?id=mock-free-fall-physics",
+      "tags": "ฟิสิกส์, แรงโน้มถ่วง, การตกอิสระ, ม.4"
+    }
+  ],
+  "reports": [
+    {
+      "id": "r1-bingo-use",
+      "timestamp": "2026-07-01T09:00:00.000Z",
+      "mediaId": "m1-math-game",
+      "academicYear": "2568",
+      "semester": "1",
+      "teacherName": "นงค์ลักษณ์ พัฒนพงษ์",
+      "usageDate": "2026-06-25",
+      "studentCount": 35,
+      "usageDetails": "นำเกมบิงโกเศษส่วนไปใช้สอนประกอบในรายวิชาคณิตศาสตร์พื้นฐาน ม.1/3 ช่วยเพิ่มความสนใจและสร้างความเข้าใจผ่านกิจกรรมแบบมีส่วนร่วม",
+      "feedback": "นักเรียนร้อยละ 85 มีคะแนนผ่านเกณฑ์การประเมินทักษะเศษส่วน และมีความกระตือรือร้นในการทำกิจกรรมกลุ่มอย่างมาก",
+      "reportFileUrl": "https://drive.google.com/open?id=mock-fraction-report-pdf"
+    },
+    {
+      "id": "r2-cell-use",
+      "timestamp": "2026-07-10T15:20:00.000Z",
+      "mediaId": "m2-science-lab",
+      "academicYear": "2568",
+      "semester": "1",
+      "teacherName": "สมศักดิ์ รักวิทยา",
+      "usageDate": "2026-07-08",
+      "studentCount": 42,
+      "usageDetails": "จัดกิจกรรมการเรียนรู้แบบกลุ่มในห้องคอมพิวเตอร์ ให้นักเรียน ม.4/1 เรียนรู้โครงสร้างเซลล์พืชผ่านแอปพลิเคชันเสมือนจริง VR ที่พัฒนาขึ้น",
+      "feedback": "นักเรียนสามารถชี้ตำแหน่งและระบุหน้าที่ของออร์แกเนลล์เซลล์พืชได้ถูกต้องขึ้น และพึงพอใจต่อเทคโนโลยี VR ในระดับดีเยี่ยม",
+      "reportFileUrl": "https://drive.google.com/open?id=mock-plant-cell-report-pdf"
+    },
+    {
+      "id": "r3-thai-use",
+      "timestamp": "2026-07-12T10:00:00.000Z",
+      "mediaId": "m3-thai-vocab",
+      "academicYear": "2568",
+      "semester": "1",
+      "teacherName": "กมลวรรณ ดวงแก้ว",
+      "usageDate": "2026-07-05",
+      "studentCount": 30,
+      "usageDetails": "ใช้แบบฝึกการจำแนกคำและทักษะการอ่านวิชาภาษาไทยพื้นฐาน ม.3/2 ในการสอนเสริมและมอบหมายงานทบทวนผ่านระบบออนไลน์ของโรงเรียน",
+      "feedback": "แบบฝึกมีความชัดเจน แต่ข้อความตัวอย่างสมาส-สนธิบางข้ออาจต้องมีเฉลยอธิบายเพิ่มเติม นักเรียนเข้าใจหลักเกณฑ์ภาษาไทยได้ดีขึ้น",
+      "reportFileUrl": "https://drive.google.com/open?id=mock-thai-samas-report"
+    }
+  ]
+}
